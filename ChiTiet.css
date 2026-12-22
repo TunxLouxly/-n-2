@@ -219,3 +219,5 @@
     .ct-dg-tong { grid-template-columns: 1fr; }
     .ct-dg-diem { border-right: none; border-bottom: 1px solid #eee; }
 }
+
+.ct-dg-diem { display: flex; align-items: center; gap: 8px; }

@@ -18,7 +18,7 @@ const danhSachThuCung = [
     { id: 5,  ten: "Bin",  loai: "Chó", tuoi: "4 tháng", nhom: "Con", gioiTinh: "Đực", icon: "🐕‍🦺", anh: "" },
     { id: 6,  ten: "Sóc",  loai: "Chó", tuoi: "3 tuổi",  nhom: "Lớn", gioiTinh: "Cái", icon: "🐶",    anh: "" },
     { id: 7,  ten: "Nâu",  loai: "Chó", tuoi: "5 tháng", nhom: "Con", gioiTinh: "Đực", icon: "🐕",    anh: "" },
-    { id: 8,  ten: "Đốm",  loai: "Chó", tuoi: "2 tuổi",  nhom: "Lớn", gioiTinh: "Cái", icon: "🦮",    anh: "" },
+    { id: 8,  ten: "Đốm",  loai: "Chó", tuoi: "2 tuổi",  nhom: "Lớn", gioiTinh: "Đực", icon: "🦮",    anh: "" },
     { id: 9,  ten: "Mực",  loai: "Chó", tuoi: "8 tháng", nhom: "Con", gioiTinh: "Đực", icon: "🐩",    anh: "" },
         { id: 10, ten: "Trọng Ngao", loai: "Chó", tuoi: "20 tuổi", nhom: "Lớn", gioiTinh: "Cái", icon: "🐕‍🦺",
       anh: "ẢNH/cho-trongngao-1.jpg",
